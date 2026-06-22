@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poções e Soluções — Botica desde 1867</title>
+  <meta name="description" content="Poções e Soluções: botica do Beco da Última Saída, vendendo poções artesanais desde 1867.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/estilo.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="container">
+      <div class="marca">
+        <img src="images/logo.png" width="30"height="40">
+        <span class="marca-texto">
+          <span class="nome-loja">Poções e Soluções</span>
+          <span class="desde">Beco da Última Saída · Desde 1867</span>
+        </span>
+      </div>
+      <nav class="nav-loja">
+        <a href="#sobre">A Botica</a>
+        <a href="#historico">Histórico</a>
+        <a href="#produtos">Poções</a>
+        <a href="#contato">Contato</a>
+        <a href="/admin">Administração</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-texto">
+        <span class="hero-eyebrow">Botica artesanal</span>
+        <h1>Para todo problema, temos um frasco com uma solução</h1>
+        <p>
+          Desde 1867, a família Merigold destila poções no fundo do Beco da
+          Última Saída. Para qualquer necessidade, temos uma receita confiável 
+          com ingredientes de qualidade para satisfaze-la.
+        </p>
+        <div class="hero-acoes">
+          <a href="#produtos" class="botao botao-primario">Ver poções disponíveis</a>
+          <a href="#historico" class="botao botao-secundario">Conhecer a história</a>
+        </div>
+      </div>
+      <div class="hero-vitrine">
+        <img src="images/cauldron.png">
+      </div>
+    </div>
+  </section>
+
+  <section class="secao sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-texto">
+        <span class="secao-eyebrow">A botica</span>
+        <h2>Poções de qualidade feitas com orgulho e cuidado</h2>
+        <p>
+          Desde a abertura da loja em 1867, acreditamos na produção cuidadosa de 
+          poções, para ajudar aqueles que não conseguiram apoio em outras fontes.
+        </p>
+        <p>
+          Hoje, sob os cuidados de Annabelle Merigold, temos uma grande seleção 
+          de produtos, que continua a crescer e um serviço de compra online para
+          a conveniência de nossos cliente.
+        </p>
+      </div>
+      <ul class="sobre-destaques">
+        <li>
+          <div>
+            <strong>Ingredientes de qualidade</strong>
+            <span>Utilizamos somente os melhores ingredientes de produtores locais</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <strong>Produção em pequena escala</strong>
+            <span>Priorizamos a produção artezanal de um produto excepcional</span>
+          </div>
+        </li>
+        <li>
+          <div>
+            <strong>Clareza de efeitos</strong>
+            <span>Toda poção vem com a explicação de efeito, duração e qualquer observação importante.</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao historico" id="historico">
+    <div class="container">
+      <div class="secao-cabecalho">
+        <span class="secao-eyebrow">Histórico da loja</span>
+        <h2>Desde 1867 servindo a comunidade</h2>
+        <p>Quase dois séculos de caldeirões borbulhando no mesmo endereço</p>
+      </div>
+      <div class="linha-do-tempo">
+        <article class="marco">
+          <img src="images/shop1.png">
+          <div class="marco-corpo">
+            <span class="marco-ano">1867</span>
+            <h3>A fundação</h3>
+            <p>Elphaba Merigold,primeira geração dos donos do negócio,
+              abre as portas da botica no Beco da Última Saída, vendendo 
+              as primeiras poções para os vizinhos do bairro.</p>
+          </div>
+        </article>
+        <article class="marco">
+          <img src="images/shop2.png">
+          <div class="marco-corpo">
+            <span class="marco-ano">1934</span>
+            <h3>Expansão</h3>
+            <p>Com a loja já sendo conhecida na região, a loja passa por 
+              uma grande expansão, aumentando o espaço e extendendo o catálogo.
+            </p>
+          </div>
+        </article>
+        <article class="marco">
+          <img src="images/shop3.png">
+          <div class="marco-corpo">
+            <span class="marco-ano">Hoje</span>
+            <h3>Modernização</h3>
+            <p>Annabelle Merigold toca o negócio da família e decide levar a botica também para a internet.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao vitrine" id="produtos">
+    <div class="container">
+      <div class="vitrine-cabecalho">
+        <div class="secao-cabecalho" style="margin-bottom:0;">
+          <span class="secao-eyebrow">Poções disponíveis</span>
+          <h2>O que está fervendo hoje</h2>
+        </div>
+        <span id="contador-vitrine" class="campo-ajuda" style="color:var(--cor-texto-suave);"></span>
+      </div>
+
+      <div class="grade-pocoes" id="grade-pocoes">
+        <div class="estado-vazio">Acendendo os caldeirões — carregando poções…</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="rodape" id="contato">
+    <div class="container">
+      <div>
+        <h4>Poções e Soluções</h4>
+        <p>Beco da Última Saída, nº 13</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li>pocoesesolucoes@mail.com</li>
+          <li>(16) 0000-0000</li>
+          <li>Seg. a sáb., 9h às 18h</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#sobre">A botica</a></li>
+          <li><a href="#historico">Histórico</a></li>
+          <li><a href="#produtos">Poções</a></li>
+          <li><a href="/admin">Área administrativa</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <div class="container">
+        Poções e Soluções — Beco da Última Saída, desde 1867.
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/loja.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administração — Poções e Soluções</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/estilo.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="admin-corpo">
+
+  <header class="admin-cabecalho">
+    <div class="container">
+      <div class="marca">
+        <img src="images/logo.png" width="40" height="40">
+        <span class="marca-texto">
+          <span class="nome-loja">Poções e Soluções</span>
+          <span class="desde">Painel da boticária</span>
+        </span>
+      </div>
+      <div style="display:flex; align-items:center; gap:18px;">
+        <span class="etiqueta-area">Área administrativa</span>
+        <a href="/" class="botao botao-secundario">Ver a loja</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-principal">
+    <div class="container admin-grade">
+
+      <section class="painel painel-sticky" aria-labelledby="titulo-cadastro">
+        <h2 id="titulo-cadastro">Cadastrar nova poção</h2>
+        <p class="painel-subtitulo">Preencha os dados abaixo para adicionar uma poção ao catálogo da loja.</p>
+
+        <form id="formulario-pocao" novalidate>
+          <div class="campo">
+            <label for="campo-nome">Nome da poção</label>
+            <input type="text" id="campo-nome" name="nome" placeholder="Ex.: Poção Blue Sky" required maxlength="80">
+          </div>
+
+          <div class="campo">
+            <label for="campo-descricao">Descrição</label>
+            <textarea id="campo-descricao" name="descricao" placeholder="Descreva o efeito e qualquer observação importante." required maxlength="400"></textarea>
+          </div>
+
+          <div class="campo">
+            <label for="campo-imagem">URL ou caminho da imagem</label>
+            <input type="text" id="campo-imagem" name="imagem" placeholder="/images/minha-pocao.jpg ou https://..." required>
+            <p class="campo-ajuda">Pode ser um caminho local (ex.: /images/poção.jpg) ou uma URL completa.</p>
+          </div>
+
+          <div class="campo">
+            <label for="campo-preco">Preço (em moedas)</label>
+            <div class="preco-input-wrapper">
+              <input type="number" id="campo-preco" name="preco" placeholder="0" min="0" required>
+            </div>
+          </div>
+
+          <div class="previa">
+            <p class="previa-titulo">Pré-visualização</p>
+            <div class="previa-imagem" id="previa-imagem">A imagem aparece aqui</div>
+          </div>
+
+          <div class="painel-acoes">
+            <button type="submit" id="botao-salvar" class="botao botao-primario">Cadastrar poção</button>
+            <button type="reset" class="botao botao-secundario">Limpar</button>
+          </div>
+
+          <div id="mensagem-formulario" class="mensagem-formulario" role="status"></div>
+        </form>
+      </section>
+
+      <section class="painel" aria-labelledby="titulo-lista">
+        <div class="lista-cabecalho">
+          <h2 id="titulo-lista">Poções cadastradas</h2>
+          <span id="contador-pocoes" class="contador-pocoes"></span>
+        </div>
+
+        <table class="tabela-pocoes">
+          <thead>
+            <tr>
+              <th scope="col">Imagem</th>
+              <th scope="col">Nome</th>
+              <th scope="col" class="col-descricao">Descrição</th>
+              <th scope="col">Preço</th>
+              <th scope="col">Ações</th>
+            </tr>
+          </thead>
+          <tbody id="corpo-tabela-pocoes">
+            <tr class="carregando-tabela"><td colspan="5">Carregando…</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>
